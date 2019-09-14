@@ -1,31 +1,29 @@
 The Hiring & Retention Office of the IRS is interested in 
 1. meeting an executive-level mandate to increase employee engagement
 1. improving employee engagement
-1. reducing employee attrition (and increasing hiring of quality candidates)
-1. improving the IRS' reputation as a place to work
+1. reducing employee attrition 
+1. improving the IRS' reputation as a place to work and attracting quality candidates
 
-There are several possible issues with goal #1
+**There are several possible issues with goal #1**
 1) The questions used to track employee engagement at the IRS may not actually track employee engagement or have a meaningful definition overall, which means that actions taken (even if best practice and effective) may not actually effect the employee engagement index.
 2) A 20% increase is a large increase if you look at how much the percentages have changed each year. Given the history of increases and the difficulty of organization change in such a large organization, it is unlikely that anything we suggest will have a quick enough implementation or impact.
 
-However, given that Andrew is interested in hiring and retaining the best employees, and not specifically in increasing the percentages in the 15 questions, it is ok that there may likely be a disconnect between what we find will help increase employee engagement as well as retention and whether or not these percentages budge. Therefore, we could approach the deliverable for this project from three directions:
+**There are also several possible issues with goals #2 and #3.**
+Improving employee engagement and reducing attrition are marathons, not sprints. And again, organizational change in such a huge organization is complicated. Implementing suggested changes or ideas may require a different culture, different leadership styles and different methods, all of which can be difficult in big organizations. A negative about increasing employee engagement is it is hard to measure, even in small organizations. However, a positive about employee retention is that is can be easier to measure, as looking at how many people left voluntarily (for retirement or not) is easier to do.
 
-* Identify what the wider HR world defines as employee engagement, how they measure it, and what they think contributes (or does not contribute) to employee engagement and what practices the IRS can put into place to increase it.
-Identify the best practices for retaining existing employees and hiring new employees, and how the IRS can implement these practices.
-* Identify what makes individuals satisfied at work and how the IRS can communicate this message to leaders.
-* Identify actions that the IRS can implement to improve employee satisfaction and retention and the IRS' reputation.
+**Goal #4 is probably the likely the easiest to achieve**
+Goal #4 may  not require changing internal processes, procedures or cultures. Attracting quality candidates is also easier to track than some of the other goals. However, attracting quality candidates and improving an agency's reputation will not translate to reducing attrition or improving employee engagement and therefore can not be done on its own.
 
-# Personas
-* President of the United States/Executive Branch
-* Commissioner of the IRS
-* Hiring and Retention Office
-* Employees
+**Conclusion**
+We are approaching the project with an toward creating deliverables that would:
 
-What about?
-* Heads of the Lowest 20%
-* The American Taxpayer
+* Identify what the wider world defines as employee engagement, how they measure it, and what they think contributes 10 (or works against) employee engagement and what practices the IRS can put into place to increase it.
+* Identify the best practices for retaining existing employees 
+* Identify the best practices in hiring quality employees employees and improving reputation
+* Identify what increases employee engagement at work 
+* Identify actions that the IRS can implement to improve employee engagement, retention and quality hiring
+* Identify the best way to communicate these messages and actions to IRS leaders.
 
-https://docs.google.com/document/d/1X0XlLk_CblesSqBwMbrYQTNzlJFkODUOxuWt3ZdVo2s/edit?usp=sharing
 
 # EPICS
 
