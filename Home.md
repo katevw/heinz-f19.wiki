@@ -1,7 +1,13 @@
-# Possible High-Level Issue
+The Hiring & Retention Office of the IRS is interested in 
+* meeting an executive-level mandate to increase employee engagement
+* improving employee engagement
+* reducing employee attrition (and increasing hiring of quality candidates)
+* improving the IRS' reputation as a place to work
+
 The questions used to track employee engagement at the IRS may not actually track employee engagement or have a meaningful definition overall 
 
 However, given that Andrew is interested in hiring and retaining the best employees, and not specifically in increasing the percentages in the 15 questions, it is ok that there may likely be a disconnect between what we find will help increase employee engagement as well as retention and whether or not these percentages budge. Therefore, we could approach the deliverable for this project from three directions:
+
 * Identify what the wider HR world defines as employee engagement, how they measure it, and what they think contributes (or does not contribute) to employee engagement and what practices the IRS can put into place to increase it.
 Identify the best practices for retaining existing employees and hiring new employees, and how the IRS can implement these practices.
 * Identify what makes individuals satisfied at work, focusing on the “9 Lies” and how the IRS can communicate this message to leaders and implement practices to improve employee satisfaction and retention.
