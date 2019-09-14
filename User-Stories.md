@@ -1,3 +1,16 @@
+# Personas
+* President of the United States/Executive Branch
+* Commissioner of the IRS
+* Hiring and Retention Office
+* Employees
+
+What about?
+* Heads of the Lowest 20%
+* The American Taxpayer
+
+https://docs.google.com/document/d/1X0XlLk_CblesSqBwMbrYQTNzlJFkODUOxuWt3ZdVo2s/edit?usp=sharing
+
+
 # User Stories
 
 ## As the IRS commissioner...
