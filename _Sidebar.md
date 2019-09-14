@@ -1,0 +1,5 @@
+## How the IRS defines employee engagement”
+“Employee engagement is the relationship between an employee and an organization. It embodies the emotional commitment that an employee has to an organization and its mission.”
+
+## How HBR/9 Lies/ADP defines employee engagement: ”
+Engagement is a positive state of mind characterized by “vigor, dedication, and absorption” (Schaufeli & Bakker, 2004). To unpack that statement just a little, “vigor” describes the willingness to invest all of oneself into work and involves high levels of conscientiousness, persistence, energy, and mental toughness. “Dedication” refers to being strongly connected to one’s work while experiencing a sense of significance, pride, enthusiasm, and challenge. And “absorption” implies being involved deeply in one’s work, such that time passes quickly and disconnecting from work becomes difficult.”
