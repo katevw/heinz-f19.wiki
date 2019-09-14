@@ -1,18 +1,10 @@
 # Possible High-Level Issue
 The questions used to track employee engagement at the IRS may not actually track employee engagement or have a meaningful definition overall 
 
-## How the IRS defines employee engagement”
-“Employee engagement is the relationship between an employee and an organization. It embodies the emotional commitment that an employee has to an organization and its mission.”
-
-## How HBR/9 Lies/ADP defines employee engagement: ”
-Engagement is a positive state of mind characterized by “vigor, dedication, and absorption” (Schaufeli & Bakker, 2004). To unpack that statement just a little, “vigor” describes the willingness to invest all of oneself into work and involves high levels of conscientiousness, persistence, energy, and mental toughness. “Dedication” refers to being strongly connected to one’s work while experiencing a sense of significance, pride, enthusiasm, and challenge. And “absorption” implies being involved deeply in one’s work, such that time passes quickly and disconnecting from work becomes difficult.”
-
-## Conclusion on this issue
-Given that Andrew is interested in hiring and retaining the best employees, and not specifically in increasing the percentages in the 15 questions, it is ok that there may likely be a disconnect between what we find will help increase employee engagement as well as retention and whether or not these percentages budge. Therefore, we could approach the deliverable for this project from three directions:
+However, given that Andrew is interested in hiring and retaining the best employees, and not specifically in increasing the percentages in the 15 questions, it is ok that there may likely be a disconnect between what we find will help increase employee engagement as well as retention and whether or not these percentages budge. Therefore, we could approach the deliverable for this project from three directions:
 * Identify what the wider HR world defines as employee engagement, how they measure it, and what they think contributes (or does not contribute) to employee engagement and what practices the IRS can put into place to increase it.
 Identify the best practices for retaining existing employees and hiring new employees, and how the IRS can implement these practices.
 * Identify what makes individuals satisfied at work, focusing on the “9 Lies” and how the IRS can communicate this message to leaders and implement practices to improve employee satisfaction and retention.
-
 
 # Personas
 * President of the United States/Executive Branch
