@@ -23,13 +23,12 @@ https://docs.google.com/document/d/1X0XlLk_CblesSqBwMbrYQTNzlJFkODUOxuWt3ZdVo2s/
 ## MANDATE
 The Office of Personnel Management outlined two President's Management Agenda milestones within the "Workforce of the 21st Century" Cross-Agency Priority Goal, Sub-goal 1:
 
-All major components/bureaus will identify its bottom 20 percenter on the 2018 Federal Employee Viewpoint Survey (FEVS) Employee Engagement Index (EEI) and target a 20 percent improvement in those organizational components by the end of fiscal year 2020.
+* All major components/bureaus will identify its bottom 20 percenter on the 2018 Federal Employee Viewpoint Survey (FEVS) Employee Engagement Index (EEI) and target a 20 percent improvement in those organizational components by the end of fiscal year 2020.
 
-All agencies will have clear standard operating procedures for disseminating the FEVS data to all organizational levels
+* All agencies will have clear standard operating procedures for disseminating the FEVS data to all organizational levels
 
-This epic recognizes that the IRS Commissioner (and all leadership) are under the mandate to work toward increasing EEI scores by 20% of those offices who were in the bottom 20% of EEI scores in 2018.
+AKA the IRS Commissioner (and all leadership) are under the mandate to work toward increasing EEI scores by 20% of those offices who were in the bottom 20% of EEI scores in 2018. See here: <drive.google.com/file/d/0B2j4pLi2chCbU2NlSkdIaW1ubVJ3YXpVWGhOWUI2cl9TalJn/view?usp=sharing>
 
-drive.google.com/file/d/0B2j4pLi2chCbU2NlSkdIaW1ubVJ3YXpVWGhOWUI2cl9TalJn/view?usp=sharing
 
 ## Retention & Recruitment
 25% of IRS employees will be up for retirement in the next few years. Staffing levels have decreased over the years, since hiring has not happened faster than attrition. This has put the same amount or more work on a smaller number of individuals. It's hypothesized that this has been a big contributor to decreased morale and that this will not help in retaining people or in hiring new ones. The Hiring and Retention Office, as well as upper management, are concerned about their workforce and want to ensure that the IRS can retain good employees, hire good new employees, and be appealing to new graduates as a place to work.
