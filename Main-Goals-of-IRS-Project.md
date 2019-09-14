@@ -1,16 +1,19 @@
 The Hiring & Retention Office of the IRS is interested in 
-* meeting an executive-level mandate to increase employee engagement
-* improving employee engagement
-* reducing employee attrition (and increasing hiring of quality candidates)
-* improving the IRS' reputation as a place to work
+1. meeting an executive-level mandate to increase employee engagement
+1. improving employee engagement
+1. reducing employee attrition (and increasing hiring of quality candidates)
+1. improving the IRS' reputation as a place to work
 
-The questions used to track employee engagement at the IRS may not actually track employee engagement or have a meaningful definition overall 
+There are several possible issues with goal #1
+1) The questions used to track employee engagement at the IRS may not actually track employee engagement or have a meaningful definition overall, which means that actions taken (even if best practice and effective) may not actually effect the employee engagement index.
+2) A 20% increase is a large increase if you look at how much the percentages have changed each year. Given the history of increases and the difficulty of organization change in such a large organization, it is unlikely that anything we suggest will have a quick enough implementation or impact.
 
 However, given that Andrew is interested in hiring and retaining the best employees, and not specifically in increasing the percentages in the 15 questions, it is ok that there may likely be a disconnect between what we find will help increase employee engagement as well as retention and whether or not these percentages budge. Therefore, we could approach the deliverable for this project from three directions:
 
 * Identify what the wider HR world defines as employee engagement, how they measure it, and what they think contributes (or does not contribute) to employee engagement and what practices the IRS can put into place to increase it.
 Identify the best practices for retaining existing employees and hiring new employees, and how the IRS can implement these practices.
-* Identify what makes individuals satisfied at work, focusing on the “9 Lies” and how the IRS can communicate this message to leaders and implement practices to improve employee satisfaction and retention.
+* Identify what makes individuals satisfied at work and how the IRS can communicate this message to leaders.
+* Identify actions that the IRS can implement to improve employee satisfaction and retention and the IRS' reputation.
 
 # Personas
 * President of the United States/Executive Branch
